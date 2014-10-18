@@ -4,3 +4,5 @@ Soundboard power located behind leftmost monitor.
 Power DMX board and hit Blackout button.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_02_lights_power.jpg)
 
+Make sure S-Video Cable is fully seated before powering the main computer. If already powered up and unable to get a picture on the TV, check the cable then reboot the computer.
+![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_computer_svideo.jpg)
