@@ -5,7 +5,7 @@ Power main TV
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_tv_power.jpg)
 
 Power stage TV
-![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_tv_power.jpg)
+![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_stagetv_power.jpg)
 
 Power DMX board and hit Blackout button.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_02_lights_power.jpg)
