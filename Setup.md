@@ -1,6 +1,6 @@
 ### Sound Board
 
-sound board power is located behind leftmost monitor. This also powers the DMX Board and wireless mic receiever.
+Sound board power is located behind leftmost monitor. This also powers the DMX Board and wireless mic receiever.
 
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_01_soundboard_power.jpg)
 
