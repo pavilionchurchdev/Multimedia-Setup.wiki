@@ -1,7 +1,10 @@
 Soundboard power located behind leftmost monitor.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_01_soundboard_power.jpg)
 
-Power DMX board and hit Blackout button.
+### DMX Board
+
+Power switch is located on the back of the board. Once powered up the board will be in "blackout" mode. Press the blackout button to toggle blackout mode off and the lights should come up to the default bank 100. Press the bank increment button until bank 103 is displayed. Press Auto/Del to begin automatic rotation of scenes 103 to 803. If the systems starts rushing through all scenes simply bump the scene time slider and it should slow the the appropriate speed. Scene change should be set to between 30 and 40 seconds.  
+
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_02_lights_power.jpg)
 
 Power main TV
