@@ -25,3 +25,9 @@ Make sure S-Video Cable is fully seated before powering the main computer. If al
 
 Load EasyWorship. Add title screen, songs, etc.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_easyworship_screen.jpg)
+
+## Shutdown
+
+Shutdown is basically just setup in reverse. Power off the TVs, amps, lightboard (making sure to hit "blackout" first*). The rest (soundboard, wireless mic) is controlled by the powerstrip in the first photo of this document. Shut down the multimedia computer last. **Do not shutdown the audio computer under the soundboard.**
+
+* If blackout is forgotten the led stage lights will stay on. To remedy this simply power the lightboard back on. It should set blackout as soon as it powers up and the lights should go off. Then turn the lightboard back off.
