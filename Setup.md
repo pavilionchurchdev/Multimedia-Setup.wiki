@@ -23,6 +23,9 @@ Power audio amps
 Make sure S-Video Cable is fully seated before powering the main computer. If already powered up and unable to get a picture on the TV, check the cable then reboot the computer.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_computer_svideo.jpg)
 
+Install batteries and test the wireless lapel mic. Top/right of this picture:
+![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_02_lights_power.jpg)
+
 Load EasyWorship. Add title screen, songs, etc.
 ![](http://e7a55536eee52dafbae26ecd45ee9339.s3.amazonaws.com/mediasetup_easyworship_screen.jpg)
 
